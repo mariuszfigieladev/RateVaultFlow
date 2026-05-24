@@ -1,0 +1,7 @@
+prompt.md
+folder_structure.txt
+__pycache__
+node_modules
+npm-debug.log
+.pytest_cache
+.venv
